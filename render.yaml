@@ -2,7 +2,7 @@ services:
   - type: web
     name: menu-de-beneficios-mockup
     runtime: static
-    buildCommand: mkdir -p public && cp -r *.html app.js img public/
+    buildCommand: mkdir -p public && cp -r *.html *.js img acceso public/
     staticPublishPath: ./public
     headers:
       - path: /*
