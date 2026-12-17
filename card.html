@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menú de Beneficios · Product card (componente)</title>
+<link rel="icon" href="img/b71b58b9c3fcaf63e0f662c28009297e.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+<style>html{background:#E9ECF0}#app{max-width:320px;margin:0 auto;background:#fff;min-height:100vh;transform:translateZ(0);box-shadow:0 0 24px rgba(0,0,0,.08)}</style>
+</head>
+<body><div role="note" style="background:#212B36;color:#fff;font:600 13px/1.4 Poppins,Arial,sans-serif;text-align:center;padding:8px 12px">Prototipo de diseño · No es la tienda real. No ingreses datos personales ni de tarjetas.</div>
+<div id="app"></div>
+<template data-component="__root">
+
+<article style="font-family: Poppins, Arial, sans-serif; color: #212B36; background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px; box-sizing: border-box; height: 100%">
+<div style="position: relative; aspect-ratio: 1 / 1; background: #FFFFFF; overflow: hidden; border-radius: 10px; display: flex; align-items: center; justify-content: center">
+<img src="{{ img }}" alt="{{ nombre }}" style="width: 100%; height: 100%; object-fit: contain">
+<span style="position: absolute; top: 10px; left: 10px; background: #0E3780; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 4px">{{ cant }}</span>
+<span style="position: absolute; bottom: 10px; left: 10px; background: #E3262B; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 4px">+15% de 12 a 15 h</span>
+</div>
+<h3 style="margin: 0; font-size: 17px; line-height: 1.3; min-height: 44px"><a href="pdp.html" style="color: #212B36; text-decoration: none">{{ nombre }}</a></h3>
+<sc-if value="{{ sesion }}" hint-placeholder-val="{{ false }}">
+<div style="min-height: 52px"><div style="font-size: 13px; color: #6B7480"><s>{{ lista }}</s> <b style="color: #0C7A3E">{{ off }}</b></div><div style="font-size: 24px; font-weight: 700; color: #0E3780">{{ precio }}</div></div>
+</sc-if>
+<sc-if value="{{ visitante }}" hint-placeholder-val="{{ true }}">
+<a href="#" style="min-height: 52px; box-sizing: border-box; display: flex; align-items: center; gap: 8px; background: #F4F5F7; border-radius: 8px; padding: 10px 12px; font-size: 14px; font-weight: 600; color: #0E3780; text-decoration: none"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0E3780" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 018 0v3"></path></svg>Ingresá para ver tu precio</a>
+</sc-if>
+<a href="pdp.html" style="margin-top: auto; height: 48px; border-radius: 8px; background: #0E3780; color: #FFFFFF; font-weight: 600; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center">Agregar al carrito</a>
+</article>
+</template>
+<script type="text/x-logic" data-logic="__root" data-props='{"item":{"editor":null},"sesion":{"editor":null},"$preview":{"width":320,"height":480}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const it = this.props.item ?? { nombre: 'Box Navideño Premium', cant: '20 productos', precio: '$51.311', lista: '$64.138', off: '20% OFF' };
+    const s = this.props.sesion ?? false;
+    return { img: it.img ?? 'img/a46f328a8972984117a83352cbd0239e.jpg', nombre: it.nombre, cant: it.cant, precio: it.precio, lista: it.lista, off: it.off, sesion: s, visitante: !s };
+  }
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

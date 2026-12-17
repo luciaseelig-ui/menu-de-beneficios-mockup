@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menú de Beneficios · Pop up newsletter (mobile)</title>
+<link rel="icon" href="img/b71b58b9c3fcaf63e0f662c28009297e.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;background:#F4F5F7}a{color:#0E3780}</style>
+<style>html{background:#E9ECF0}#app{max-width:390px;margin:0 auto;background:#fff;min-height:100vh;transform:translateZ(0);box-shadow:0 0 24px rgba(0,0,0,.08)}</style>
+</head>
+<body><div role="note" style="background:#212B36;color:#fff;font:600 13px/1.4 Poppins,Arial,sans-serif;text-align:center;padding:8px 12px">Prototipo de diseño · No es la tienda real. No ingreses datos personales ni de tarjetas.</div>
+<div id="app"></div>
+<template data-component="__root">
+
+<div style="position: relative; height: 844px; overflow: hidden; font-family: Poppins, Arial, sans-serif; color: #212B36; background: rgba(14,30,60,.5)">
+<div role="dialog" aria-modal="true" aria-label="Suscribite al newsletter" style="position: absolute; left: 0; right: 0; bottom: 0; background: #FFFFFF; border-radius: 20px 20px 0 0; overflow: hidden">
+<div style="position: relative; height: 110px"><img src="img/147cb6fe6c3a93a8b2024f7dc4d82131.jpg" alt="Postre casero con dulce de leche y merengue" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<a href="home-mobile.html" aria-label="Cerrar" style="display: flex; align-items: center; justify-content: center; text-decoration: none; position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; border: 0; border-radius: 20px; background: #FFFFFF; color: #0E3780; font-size: 20px">×</a></div>
+<div style="padding: 20px 16px 24px">
+<sc-if value="{{ form }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; background: #FFF1C2; color: #0E3780; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 12px">NEWSLETTER MENÚ DE BENEFICIOS</span>
+<h2 style="margin: 0; font-size: 22px; line-height: 1.2; color: #0E3780">Enterate primero de los box y los descuentos de tu empresa</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #3A4652">
+<li style="display: flex; gap: 8px"><span style="color: #0C7A3E; font-weight: 700">✓</span>El Box del mes antes que nadie</li>
+<li style="display: flex; gap: 8px"><span style="color: #0C7A3E; font-weight: 700">✓</span>Aviso de cada Happy Hour con cupón extra</li>
+<li style="display: flex; gap: 8px"><span style="color: #0C7A3E; font-weight: 700">✓</span>Recetas fáciles con los productos de tu box</li>
+</ul>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #3A4652">Tu email<input type="email" autocomplete="email" placeholder="nombre@tuempresa.com" style="height: 48px; border: 1px solid #CDD3DA; border-radius: 8px; padding: 0 14px; font-family: inherit; font-size: 16px"></label>
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px"><legend style="padding: 0; margin-bottom: 6px; font-size: 14px; font-weight: 600; color: #3A4652">Fecha de nacimiento</legend>
+<div style="display: grid; grid-template-columns: 1fr 1.4fr 1.2fr; gap: 8px"><select aria-label="Día" style="height: 48px; border: 1px solid #CDD3DA; border-radius: 8px; padding: 0 10px; font-family: inherit; font-size: 16px; background: #FFFFFF; color: #3A4652; min-width: 0"><option>Día</option><option>1</option></select><select aria-label="Mes" style="height: 48px; border: 1px solid #CDD3DA; border-radius: 8px; padding: 0 10px; font-family: inherit; font-size: 16px; background: #FFFFFF; color: #3A4652; min-width: 0"><option>Mes</option><option>Enero</option></select><select aria-label="Año" style="height: 48px; border: 1px solid #CDD3DA; border-radius: 8px; padding: 0 10px; font-family: inherit; font-size: 16px; background: #FFFFFF; color: #3A4652; min-width: 0"><option>Año</option><option>1990</option></select></div>
+<span style="font-size: 12px; color: #5A6672">Para mandarte un regalo en tu cumple.</span></fieldset>
+<div style="display: flex; gap: 10px; align-items: flex-start; font-size: 12px; color: #5A6672; line-height: 1.4"><span aria-hidden="true" style="width: 18px; height: 18px; flex: none; border-radius: 4px; background: #0C7A3E; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">✓</span><span>Acepto recibir comunicaciones de Menú de Beneficios. Podés darte de baja cuando quieras. <a href="#">Política de privacidad</a></span></div>
+<button type="button" onClick="{{ enviar }}" style="height: 52px; border: 0; border-radius: 8px; background: #0E3780; color: #FFFFFF; font-family: inherit; font-weight: 700; font-size: 16px; cursor: pointer">Quiero recibir novedades</button>
+<a href="home-mobile.html" style="align-self: center; font-size: 13px; color: #5A6672">Ahora no</a>
+</div>
+</sc-if>
+<sc-if value="{{ ok }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center; padding: 24px 0">
+<span style="width: 64px; height: 64px; border-radius: 32px; background: #E8F6EE; color: #0C7A3E; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700">✓</span>
+<h2 style="margin: 0; font-size: 24px; color: #0E3780">¡Listo, ya estás suscripto!</h2>
+<p style="margin: 0; font-size: 14px; color: #3A4652; line-height: 1.5">Te mandamos un mail para confirmar tu dirección. Revisá también la carpeta de promociones.</p>
+<a href="plp-mobile.html" style="height: 48px; padding: 0 24px; border-radius: 8px; background: #0E3780; color: #FFFFFF; font-weight: 700; text-decoration: none; display: flex; align-items: center">Ver el Box del mes</a>
+<button type="button" onClick="{{ enviar }}" style="border: 0; background: none; font-family: inherit; font-size: 12px; color: #5B46F9; cursor: pointer">Volver al formulario</button>
+</div>
+</sc-if>
+</div>
+</div>
+</div>
+</template>
+<script type="text/x-logic" data-logic="__root" data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { ok: false }; }
+  renderVals() {
+    const ok = this.state.ok;
+    return { ok, form: !ok, enviar: () => this.setState({ ok: !ok }) };
+  }
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

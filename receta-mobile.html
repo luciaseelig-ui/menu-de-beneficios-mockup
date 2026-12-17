@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menú de Beneficios · Landing de receta (mobile)</title>
+<link rel="icon" href="img/b71b58b9c3fcaf63e0f662c28009297e.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0E3780}a:hover{color:#08245A}
+</style>
+<style>html{background:#E9ECF0}#app{max-width:390px;margin:0 auto;background:#fff;min-height:100vh;transform:translateZ(0);box-shadow:0 0 24px rgba(0,0,0,.08)}</style>
+</head>
+<body><div role="note" style="background:#212B36;color:#fff;font:600 13px/1.4 Poppins,Arial,sans-serif;text-align:center;padding:8px 12px">Prototipo de diseño · No es la tienda real. No ingreses datos personales ni de tarjetas.</div>
+<div id="app"></div>
+<template data-component="__root">
+
+<div style="width: 390px; height: 2300px; box-sizing: border-box; overflow: hidden; position: relative; font-family: Poppins, Arial, sans-serif; color: #212B36; background: #F4F5F7">
+
+<div style="background: #0E3780; color: #FFFFFF; font-size: 11px; padding: 6px 12px; text-align: center"><b style="background: #FFFFFF; color: #0E3780; padding: 1px 6px; border-radius: 3px">HH2026</b> +15% OFF de 12 a 15 h</div>
+<div style="background: #FFFFFF; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #E3E6EB">
+<span style="display: flex; align-items: center; gap: 10px"><a href="mega-mobile.html" aria-label="Abrir categorías" style="width: 44px; height: 44px; border-radius: 8px; background: #EAF4FB; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E3780" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></a><a href="home-mobile.html" style="display: block; line-height: 0"><img src="img/b71b58b9c3fcaf63e0f662c28009297e.png" alt="Menú de Beneficios · Molino Cañuelas" style="height: 40px; width: auto; display: block"></a></span>
+<a href="#" style="background: #0E3780; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; padding: 12px 14px; border-radius: 8px">Ingresar</a>
+</div>
+
+<div style="padding-bottom: 90px">
+<img src="img/a15af45b4b3c0acb26a8bd7c29b4343b.jpg" alt="Pila de pancakes con arándanos, frutillas y miel" style="width: 100%; height: 260px; object-fit: cover; display: block">
+<div style="padding: 16px; display: flex; flex-direction: column; gap: 16px">
+<div style="font-size: 12px; color: #5A6672">Inicio › <a href="#">Recetas</a> › Pancakes</div>
+<h1 style="margin: 0; font-size: 26px; line-height: 1.2; color: #0E3780">Pancakes con frutas y miel</h1>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="display: inline-flex; align-items: center; gap: 6px; background: #EAF4FB; color: #0E3780; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 16px">⏱ [XX] min</span><span style="display: inline-flex; align-items: center; gap: 6px; background: #EAF4FB; color: #0E3780; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 16px">🍽 [X] porc.</span><span style="display: inline-flex; align-items: center; gap: 6px; background: #EAF4FB; color: #0E3780; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 16px">Fácil</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-size: 20px">Ingredientes</h2><span style="font-size: 12px; color: #5A6672">{{ progreso }}</span></div>
+<span style="font-size: 12px; color: #5A6672">Tocá cada ingrediente para marcarlo mientras cocinás.</span>
+<sc-for list="{{ ingredientes }}" as="g" hint-placeholder-count="8">
+<button type="button" onClick="{{ g.go }}" style="display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 6px 0; border: 0; border-bottom: 1px solid #EEF0F3; background: none; text-align: left; font-family: inherit; font-size: 15px; color: {{ g.tc }}; text-decoration: {{ g.deco }}; cursor: pointer"><span aria-hidden="true" style="width: 22px; height: 22px; flex: none; border-radius: 6px; border: 2px solid {{ g.bd }}; background: {{ g.bg }}; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; text-decoration: none">{{ g.mark }}</span>{{ g.t }}</button>
+</sc-for>
+</div>
+<div style="display: flex; gap: 14px; align-items: center; background: #FFF8E6; border: 1px solid #F3D58A; border-radius: 12px; padding: 14px">
+<span style="width: 64px; height: 44px; flex: none; background: #FFFFFF; border-radius: 8px; display: flex; align-items: center; justify-content: center; padding: 6px; box-sizing: border-box"><img src="img/64be7e8300a6f0f21ee03ba2815418ba.png" alt="Pureza" style="max-width: 100%; max-height: 100%"></span>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 4px"><b style="font-size: 14px">Usamos Harina Pureza Leudante 0% Sodio</b><span style="font-size: 12px; color: #5A6672">Con precio de empresa.</span></div>
+<a href="plp.html" style="height: 40px; padding: 0 14px; border-radius: 8px; background: #0E3780; color: #FFFFFF; font-weight: 600; font-size: 13px; text-decoration: none; display: flex; align-items: center; white-space: nowrap">Ver productos</a>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 20px">Preparación</h2>
+<sc-for list="{{ pasos }}" as="p" hint-placeholder-count="7">
+<div style="display: flex; gap: 14px"><span style="width: 34px; height: 34px; flex: none; border-radius: 17px; background: #0E3780; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">{{ p.n }}</span><div style="display: flex; flex-direction: column; gap: 2px; padding-top: 5px"><b style="font-size: 15px">{{ p.t }}</b><span style="font-size: 15px; line-height: 1.55; color: #3A4652">{{ p.d }}</span></div></div>
+</sc-for>
+</div>
+<h2 style="margin: 4px 0 0; font-size: 20px">Más recetas con Pureza</h2>
+<div style="display: flex; gap: 12px; overflow-x: auto; margin-right: -16px">
+<sc-for list="{{ relacionadas }}" as="r" hint-placeholder-count="3">
+<a href="#" style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 12px; overflow: hidden; text-decoration: none; color: #212B36; display: flex; flex-direction: column; flex: none; width: 220px"><img src="{{ r.img }}" alt="{{ r.n }}" style="width: 100%; height: 130px; object-fit: cover; display: block"><span style="padding: 12px; display: flex; flex-direction: column; gap: 4px"><b style="font-size: 15px">{{ r.n }}</b><span style="font-size: 12px; color: #5A6672">⏱ {{ r.m }}</span></span></a>
+</sc-for>
+</div>
+</div>
+</div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; background: #FFFFFF; border-top: 1px solid #E3E6EB; padding: 12px 16px; display: flex; gap: 10px; box-shadow: 0 -8px 16px rgba(14,55,128,.08)">
+<a href="#" style="flex: 1; height: 48px; border-radius: 8px; border: 1.5px solid #0E3780; color: #0E3780; font-weight: 600; text-decoration: none; display: flex; align-items: center; justify-content: center">▶ Ver video</a>
+<a href="plp-mobile.html" style="flex: 1; height: 48px; border-radius: 8px; background: #0E3780; color: #FFFFFF; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center">Comprar ingredientes</a>
+</div>
+</div>
+</template>
+<script type="text/x-logic" data-logic="__root" data-props='{"$preview":{"width":390,"height":2300}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { hechos: [] }; }
+  renderVals() {
+    const h = this.state.hechos;
+    const toggle = (i) => () => this.setState({ hechos: h.includes(i) ? h.filter(x => x !== i) : [...h, i] });
+    const ING = ["250 g de Harina Pureza Leudante 0% Sodio", "50 g de azúcar", "300 cc de leche", "10 cc de jugo de limón", "1 huevo", "50 g de manteca derretida", "1 cdta de esencia de vainilla", "Opcional: ralladura de media naranja"];
+    const ST = [{"t": "Cortá la leche", "d": "En un bowl, mezclá la leche con el jugo de limón y dejala reposar unos minutos hasta que se corte ligeramente."}, {"t": "Sumá los líquidos", "d": "Agregá el huevo, la manteca derretida y la vainilla. Si querés, sumá la ralladura de naranja."}, {"t": "Mezclá los secos", "d": "En otro recipiente, mezclá la Harina Pureza Leudante 0% Sodio con el azúcar."}, {"t": "Uní todo", "d": "Uní los ingredientes y mezclá con batidor hasta obtener una preparación lisa, sin batir de más."}, {"t": "Dejá reposar", "d": "Dejá reposar la mezcla durante 10 minutos."}, {"t": "Cociná", "d": "Calentá una sartén antiadherente a fuego medio, pincelala con manteca, volcá porciones y cociná hasta que se formen burbujas. Da vuelta y dorá unos segundos más."}, {"t": "Serví", "d": "Servilos tibios con miel, frutas frescas o el topping que más te guste."}];
+    return {
+      menu: this.state.menu, menuBg: this.state.menu ? '#0E3780' : '#EAF4FB', menuFg: this.state.menu ? '#FFFFFF' : '#0E3780', toggleMenu: () => this.setState({ menu: !this.state.menu }),
+      ingredientes: ING.map((t, i) => { const ok = h.includes(i); return { t, go: toggle(i), bg: ok ? '#0C7A3E' : '#FFFFFF', bd: ok ? '#0C7A3E' : '#CDD3DA', tc: ok ? '#8A94A0' : '#212B36', deco: ok ? 'line-through' : 'none', mark: ok ? '✓' : '' }; }),
+      progreso: h.length + ' de ' + ING.length + ' listos',
+      pasos: ST.map((s, i) => ({ n: String(i + 1), t: s.t, d: s.d })),
+      relacionadas: [{ n: 'Postre con dulce de leche y merengue', img: 'img/147cb6fe6c3a93a8b2024f7dc4d82131.jpg', m: '[XX] min' }, { n: 'Pizza casera con harina Pureza', img: 'img/05d7d3d7df72026e1584fa8817a89312.jpg', m: '[XX] min' }, { n: '[Otra receta con Pureza Leudante]', img: 'img/a15af45b4b3c0acb26a8bd7c29b4343b.jpg', m: '[XX] min' }]
+    };
+  }
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

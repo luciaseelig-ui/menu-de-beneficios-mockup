@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menú de Beneficios · Preguntas frecuentes (mobile)</title>
+<link rel="icon" href="img/b71b58b9c3fcaf63e0f662c28009297e.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0E3780}a:hover{color:#08245A}
+</style>
+<style>html{background:#E9ECF0}#app{max-width:390px;margin:0 auto;background:#fff;min-height:100vh;transform:translateZ(0);box-shadow:0 0 24px rgba(0,0,0,.08)}</style>
+</head>
+<body><div role="note" style="background:#212B36;color:#fff;font:600 13px/1.4 Poppins,Arial,sans-serif;text-align:center;padding:8px 12px">Prototipo de diseño · No es la tienda real. No ingreses datos personales ni de tarjetas.</div>
+<div id="app"></div>
+<template data-component="__root">
+
+<div style="width: 390px; height: 1500px; box-sizing: border-box; overflow: hidden; position: relative; font-family: Poppins, Arial, sans-serif; color: #212B36; background: #F4F5F7">
+
+<div style="background: #0E3780; color: #FFFFFF; font-size: 11px; padding: 6px 12px; text-align: center"><b style="background: #FFFFFF; color: #0E3780; padding: 1px 6px; border-radius: 3px">HH2026</b> +15% OFF de 12 a 15 h</div>
+<div style="background: #FFFFFF; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #E3E6EB">
+<span style="display: flex; align-items: center; gap: 10px"><a href="mega-mobile.html" aria-label="Abrir categorías" style="width: 44px; height: 44px; border-radius: 8px; background: #EAF4FB; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E3780" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></a><a href="home-mobile.html" style="display: block; line-height: 0"><img src="img/b71b58b9c3fcaf63e0f662c28009297e.png" alt="Menú de Beneficios · Molino Cañuelas" style="height: 40px; width: auto; display: block"></a></span>
+<a href="#" style="background: #0E3780; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; padding: 12px 14px; border-radius: 8px">Ingresar</a>
+</div>
+
+<div style="padding: 16px; display: flex; flex-direction: column; gap: 16px">
+<div style="font-size: 12px; color: #5A6672">Inicio › Preguntas frecuentes</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h1 style="margin: 0; font-size: 26px; color: #0E3780">Preguntas frecuentes</h1>
+<div style="display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #CDD3DA; border-radius: 10px; padding: 0 14px; height: 52px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E3780" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input type="search" aria-label="Buscar en preguntas frecuentes" placeholder="Buscá tu duda: envío, devolución, pago…" style="border: 0; flex: 1; font-family: inherit; font-size: 16px; outline: none; background: transparent"></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 14px; overflow: hidden">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="6">
+<div style="border-bottom: 1px solid #EEF0F3">
+<button type="button" aria-expanded="{{ f.exp }}" onClick="{{ f.go }}" style="width: 100%; display: flex; align-items: center; gap: 12px; padding: 16px; border: 0; background: none; text-align: left; font-family: inherit; font-size: 15px; font-weight: 600; color: #212B36; cursor: pointer"><span style="flex: 1">{{ f.q }}<sc-if value="{{ f.nueva }}" hint-placeholder-val="{{ false }}"><span style="margin-left: 8px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 4px; vertical-align: middle">NUEVA</span></sc-if></span><span aria-hidden="true" style="width: 32px; height: 32px; flex: none; border-radius: 16px; background: #EAF4FB; color: #0E3780; font-size: 20px; display: flex; align-items: center; justify-content: center">{{ f.signo }}</span></button>
+<sc-if value="{{ f.abierta }}" hint-placeholder-val="{{ false }}"><div style="padding: 0 16px 16px; font-size: 15px; line-height: 1.6; color: #3A4652; max-width: 760px">{{ f.a }}</div></sc-if>
+</div>
+</sc-for>
+</div>
+<section style="background: #0E3780; color: #FFFFFF; border-radius: 14px; padding: 18px 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="flex: 1; display: flex; flex-direction: column; gap: 4px"><b style="font-size: 18px">¿No encontraste tu respuesta?</b><span style="font-size: 14px; opacity: .85">Atención al cliente de lunes a viernes de 9 a 18 h. Tené a mano tu número de pedido.</span></div>
+<a href="#" style="height: 48px; padding: 0 18px; border-radius: 8px; background: #25A35A; color: #FFFFFF; font-weight: 700; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px">WhatsApp [CONFIRMAR NÚMERO ÚNICO]</a>
+<a href="#" style="height: 48px; padding: 0 18px; border-radius: 8px; background: #FFFFFF; color: #0E3780; font-weight: 600; text-decoration: none; display: flex; align-items: center; justify-content: center">contacto@menudebeneficios.com</a>
+</section>
+</div>
+</div>
+</template>
+<script type="text/x-logic" data-logic="__root" data-props='{"$preview":{"width":390,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { menu: false, cat: 'todas', abierta: 1 }; }
+  renderVals() {
+    const FAQ = [{"c": "cuenta", "q": "¿Qué es Menú de Beneficios?", "a": "Es la tienda de Molino Cañuelas con box y productos de primeras marcas a precios exclusivos para empleados de empresas con convenio. Te lo enviamos a tu casa o a tu empresa.", "nueva": false}, {"c": "cuenta", "q": "¿Cómo hago para ver los precios?", "a": "[COMPLETAR] Los precios se ven solo con tu cuenta. Contá cómo se registra un empleado y qué hacer si su empresa todavía no está adherida.", "nueva": true}, {"c": "cuenta", "q": "¿Puedo modificar mis datos?", "a": "Sí. Ingresá a \"Mi cuenta\" para cambiar tus datos y a \"Direcciones\" para tu domicilio de entrega. Los cambios no modifican pedidos que ya hiciste.", "nueva": false}, {"c": "pedidos", "q": "¿Qué medios de pago aceptan?", "a": "[COMPLETAR] Tarjetas de crédito y débito, Mercado Pago y gift card. Indicar cuotas vigentes.", "nueva": true}, {"c": "pedidos", "q": "Hice un pedido y figura pendiente. ¿Qué hago?", "a": "Esperá: suele ser una demora en la aprobación del pago. [COMPLETAR plazo, ej. hasta 48 h hábiles]. Si sigue pendiente después de ese plazo, escribinos.", "nueva": false}, {"c": "pedidos", "q": "¿Puedo cancelar mi pedido una vez que pagué?", "a": "Sí. Completá el formulario del Botón de arrepentimiento con tu número de pedido.", "nueva": false}, {"c": "pedidos", "q": "Recibí un reembolso que no pedí. ¿Por qué?", "a": "Puede pasar si nos quedamos sin stock de algún producto de tu compra. Te devolvemos el dinero por el mismo medio de pago y lo ves según el cierre de tu tarjeta. El detalle está en la factura que te llega por mail.", "nueva": false}, {"c": "envios", "q": "¿Hacen envíos a todo el país?", "a": "Sí, a todo el país excepto Tierra del Fuego. Podés recibirlo en tu casa o retirarlo en sucursales de OCA o puntos Rapipago.", "nueva": false}, {"c": "envios", "q": "¿Cuánto tarda y cuánto cuesta el envío?", "a": "[COMPLETAR] Plazos por zona. El envío es gratis en CABA y GBA a partir de $60.000.", "nueva": true}, {"c": "devoluciones", "q": "Quiero devolver un producto. ¿Qué hago?", "a": "Revisá el pedido al recibirlo y, si algo está mal, rechazá la entrega. Tenés 24 h desde la recepción para pedir una devolución; el producto tiene que estar cerrado y en las mismas condiciones. Te reintegramos por el mismo medio de pago.", "nueva": false}, {"c": "devoluciones", "q": "¿Qué son los productos de consumo inmediato?", "a": "Productos con precio reducido que vencen en 30 días o menos. No tienen cambios, devoluciones ni reembolsos.", "nueva": false}];
+    const CATS = [{"id": "todas", "n": "Todas"}, {"id": "cuenta", "n": "Cuenta y acceso"}, {"id": "pedidos", "n": "Pedidos y pagos"}, {"id": "envios", "n": "Envíos"}, {"id": "devoluciones", "n": "Cambios y devoluciones"}];
+    const { cat, abierta } = this.state;
+    return {
+      visitante: true, sesion: false,
+      menu: this.state.menu, menuBg: this.state.menu ? '#0E3780' : '#EAF4FB', menuFg: this.state.menu ? '#FFFFFF' : '#0E3780', toggleMenu: () => this.setState({ menu: !this.state.menu }),
+      cats: CATS.map(c => ({ n: c.n + ' (' + (c.id === 'todas' ? FAQ.length : FAQ.filter(f => f.c === c.id).length) + ')', go: () => this.setState({ cat: c.id, abierta: -1 }), bg: cat === c.id ? '#0E3780' : '#FFFFFF', fg: cat === c.id ? '#FFFFFF' : '#0E3780', on: String(cat === c.id) })),
+      faqs: FAQ.map((f, i) => ({ ...f, i })).filter(f => cat === 'todas' || f.c === cat).map(f => ({ q: f.q, a: f.a, nueva: f.nueva, abierta: abierta === f.i, cerrada: abierta !== f.i, signo: abierta === f.i ? '−' : '+', exp: String(abierta === f.i), go: () => this.setState({ abierta: abierta === f.i ? -1 : f.i }) }))
+    };
+  }
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

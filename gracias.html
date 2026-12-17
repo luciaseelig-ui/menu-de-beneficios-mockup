@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menú de Beneficios · Thank you page (desktop)</title>
+<link rel="icon" href="img/b71b58b9c3fcaf63e0f662c28009297e.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F5F7}
+a{color:#0E3780}a:hover{color:#08245A}
+</style>
+</head>
+<body><div role="note" style="background:#212B36;color:#fff;font:600 13px/1.4 Poppins,Arial,sans-serif;text-align:center;padding:8px 12px">Prototipo de diseño · No es la tienda real. No ingreses datos personales ni de tarjetas.</div>
+<div id="app"></div>
+<template data-component="__root">
+
+<div style="font-family: Poppins, Arial, sans-serif; color: #212B36; background: #F4F5F7">
+<header style="background: #FFFFFF; border-bottom: 1px solid #E3E6EB">
+<div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
+<a href="home.html" style="display: block; line-height: 0"><img src="img/b71b58b9c3fcaf63e0f662c28009297e.png" alt="Menú de Beneficios · Molino Cañuelas" style="height: 52px; width: auto; display: block"></a>
+<span style="font-size: 14px">Hola, [Nombre]</span>
+</div>
+</header>
+<main style="max-width: 1080px; margin: 0 auto; padding: 32px 32px 48px; display: flex; flex-direction: column; gap: 20px">
+
+<section style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-start">
+<div style="display: flex; gap: 16px; align-items: center">
+<span style="width: 56px; height: 56px; border-radius: 28px; background: #E8F6EE; display: flex; align-items: center; justify-content: center; flex: none"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0C7A3E" stroke-width="2.5"><path d="M5 12l5 5 9-10"></path></svg></span>
+<div><h1 style="margin: 0; font-size: 28px">¡Gracias por tu compra!</h1>
+<p style="margin: 4px 0 0; font-size: 14px; color: #5A6672">Pedido #1680800513941-01 · En unos minutos te llega el detalle por mail. Si no lo ves, revisá spam o promociones.</p></div>
+</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center">
+<a href="mail.html" style="height: 44px; padding: 0 18px; border-radius: 8px; background: #0E3780; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; display: flex; align-items: center">Ver mi pedido</a>
+<a href="home.html" style="height: 44px; box-sizing: border-box; padding: 0 18px; border: 1.5px solid #0E3780; border-radius: 8px; color: #0E3780; text-decoration: none; font-weight: 600; font-size: 14px; display: flex; align-items: center">Seguir comprando</a>
+<span style="display: inline-flex; width: 22px; height: 22px; border-radius: 11px; background: #5B46F9; color: #FFFFFF; font-size: 11px; font-weight: 700; align-items: center; justify-content: center">31</span>
+</div>
+</div>
+
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-weight: 700; font-size: 15px">Llega hasta el 11/12</span><span style="font-size: 13px; color: #5A6672">· Entrega Cabify</span><span style="display: inline-flex; width: 22px; height: 22px; border-radius: 11px; background: #5B46F9; color: #FFFFFF; font-size: 11px; font-weight: 700; align-items: center; justify-content: center">32</span></div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{ pasos }}" as="p" hint-placeholder-count="4">
+<li style="display: flex; flex-direction: column; gap: 8px"><div style="height: 6px; border-radius: 3px; background: {{ p.barra }}"></div><span style="font-size: 13px; font-weight: 600; color: {{ p.color }}">{{ p.nombre }}</span><span style="font-size: 12px; color: #5A6672">{{ p.detalle }}</span></li>
+</sc-for>
+</ol>
+</section>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+<section style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; font-size: 14px; display: flex; flex-direction: column; gap: 6px"><h2 style="margin: 0 0 6px; font-size: 15px; display: flex; gap: 8px; align-items: center">Tus datos <span style="display: inline-flex; width: 20px; height: 20px; border-radius: 10px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; align-items: center; justify-content: center">33</span></h2><span>[Nombre y apellido]</span><span style="color: #5A6672">Mail: [mail]</span><span style="color: #5A6672">DNI: [DNI]</span><span style="color: #5A6672">Teléfono: [teléfono]</span></section>
+<section style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; font-size: 14px; display: flex; flex-direction: column; gap: 6px"><h2 style="margin: 0 0 6px; font-size: 15px">Pago</h2><span>Visa terminada en [0000]</span><span style="color: #5A6672">$104.596 en 1 pago</span><span style="align-self: flex-start; background: #FFF4D6; color: #7A5A00; font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 4px">Aprobación: de 5 min a 5 días hábiles</span></section>
+<section style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 12px; padding: 18px; font-size: 14px; display: flex; flex-direction: column; gap: 6px"><h2 style="margin: 0 0 6px; font-size: 15px; display: flex; gap: 8px; align-items: center">Envío <span style="display: inline-flex; width: 20px; height: 20px; border-radius: 10px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; align-items: center; justify-content: center">29</span></h2><span>[Calle y número]</span><span style="color: #5A6672">[Localidad], [Provincia] · CP [0000]</span><span style="color: #5A6672">Entrega Cabify · hasta 4 días hábiles desde que se aprueba el pago</span></section>
+</div>
+
+<section style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 12px; padding: 20px; display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 2 1 420px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 16px">Tu pedido (2 productos)</h2>
+<sc-for list="{{ items }}" as="i" hint-placeholder-count="2">
+<div style="display: flex; gap: 14px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid #EEF0F3"><img src="{{ i.img }}" alt="{{ i.nombre }}" style="width: 64px; height: 64px; flex: none; border-radius: 8px; object-fit: contain; background: #FFFFFF; border: 1px solid #EEF0F3"><span style="flex: 1; font-size: 14px; font-weight: 600">{{ i.nombre }}<span style="display: block; font-weight: 400; color: #5A6672; font-size: 13px">Cantidad: 1</span></span><span style="font-weight: 700">{{ i.precio }}</span></div>
+</sc-for>
+</div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<h2 style="margin: 0; font-size: 16px; display: flex; gap: 8px; align-items: center">Resumen <span style="display: inline-flex; width: 20px; height: 20px; border-radius: 10px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; align-items: center; justify-content: center">28</span><span style="display: inline-flex; width: 20px; height: 20px; border-radius: 10px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; align-items: center; justify-content: center">30</span></h2>
+<div style="display: flex; justify-content: space-between"><span>Subtotal (2)</span><span>$163.431</span></div>
+<div style="display: flex; justify-content: space-between; color: #0C7A3E"><span>Descuentos</span><span>−$58.835</span></div>
+<div style="display: flex; justify-content: space-between"><span>Envío</span><span style="color: #0C7A3E; font-weight: 600">Gratis</span></div>
+<div style="display: flex; justify-content: space-between; font-size: 18px; font-weight: 700; border-top: 1px solid #E3E6EB; padding-top: 10px"><span>Total</span><span>$104.596</span></div>
+<a href="#" style="font-size: 13px">Imprimir comprobante</a>
+<a href="#" style="font-size: 12px; color: #6B7480">¿Necesitás cancelar? Hacelo desde el detalle del pedido</a>
+</div>
+</section>
+
+<section style="background: #0E3780; color: #FFFFFF; border-radius: 12px; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<div style="display: flex; gap: 10px; align-items: center"><span style="display: inline-flex; width: 22px; height: 22px; border-radius: 11px; background: #FFFFFF; color: #5B46F9; font-size: 11px; font-weight: 700; align-items: center; justify-content: center">34</span><div><b>¿Querés enterarte de los próximos box y descuentos?</b><div style="font-size: 13px; color: #D6E6F5">Te los mandamos a tu mail de siempre.</div></div></div>
+<button type="button" style="height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #FFFFFF; color: #0E3780; font-family: inherit; font-weight: 700">Quiero recibir novedades</button>
+</section>
+</main>
+</div>
+</template>
+<script type="text/x-logic" data-logic="__root" data-props='{"$preview":{"width":1280,"height":1060}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      pasos: [
+        { nombre: 'Pedido recibido', detalle: '3/12, 12:57', barra: '#0C7A3E', color: '#0C7A3E' },
+        { nombre: 'Pago en aprobación', detalle: 'Te avisamos por mail', barra: '#0E3780', color: '#0E3780' },
+        { nombre: 'En camino', detalle: 'Con número de seguimiento', barra: '#E3E6EB', color: '#6B7480' },
+        { nombre: 'Entregado', detalle: 'Hasta el 11/12', barra: '#E3E6EB', color: '#6B7480' }
+      ],
+      items: [
+        { nombre: 'Box Navideño Sin Gluten', precio: '$63.548', img: 'img/f15d9451a2b2d2adcaa0ae96f9108631.jpg' },
+        { nombre: 'Box Navideño Premium', precio: '$41.048', img: 'img/a46f328a8972984117a83352cbd0239e.jpg' }
+      ]
+    };
+  }
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

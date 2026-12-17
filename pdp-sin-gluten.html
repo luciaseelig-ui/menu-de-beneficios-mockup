@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menú de Beneficios · PDP Box Navideño Sin Gluten (desktop)</title>
+<link rel="icon" href="img/b71b58b9c3fcaf63e0f662c28009297e.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F5F7}
+a{color:#0E3780}a:hover{color:#08245A}
+</style>
+</head>
+<body><div role="note" style="background:#212B36;color:#fff;font:600 13px/1.4 Poppins,Arial,sans-serif;text-align:center;padding:8px 12px">Prototipo de diseño · No es la tienda real. No ingreses datos personales ni de tarjetas.</div>
+<div id="app"></div>
+<template data-component="__root">
+
+<div style="font-family: Poppins, Arial, sans-serif; color: #212B36; background: #F4F5F7">
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #E3E6EB; position: relative">
+<div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px 12px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center">
+<a href="home.html" style="display: block; line-height: 0"><img src="img/b71b58b9c3fcaf63e0f662c28009297e.png" alt="Menú de Beneficios · Molino Cañuelas" style="height: 52px; width: auto; display: block"></a>
+<div style="flex: 1 1 320px; display: flex; align-items: center; background: #F4F5F7; border-radius: 8px; padding: 0 14px; height: 44px">
+<input type="search" aria-label="Buscar productos" placeholder="Buscá box, harinas, aceites…" style="border: 0; background: transparent; flex: 1; font-family: inherit; font-size: 14px; outline: none">
+</div>
+<sc-if value="{{ visitante }}" hint-placeholder-val="{{ true }}"><a href="#" style="background: #0E3780; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 11px 18px; border-radius: 8px">Ingresar</a></sc-if>
+<sc-if value="{{ sesion }}" hint-placeholder-val="{{ false }}"><span style="font-size: 14px">Hola, Lucía · <a href="carrito-sesion.html" style="font-weight: 600">Carrito (2)</a></span></sc-if>
+<nav style="width: 100%; display: flex; gap: 8px 28px; flex-wrap: wrap; align-items: center; font-size: 15px; font-weight: 600; padding: 4px 0 0">
+<button type="button" onClick="{{ toggleMenu }}" aria-expanded="{{ menu }}" style="display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; border: 0; border-radius: 8px; background: {{ menuBg }}; color: {{ menuFg }}; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>Categorías</button>
+<a href="plp.html" style="text-decoration: none">Box del mes</a><a href="plp.html" style="text-decoration: none">Sin gluten</a><a href="plp.html" style="text-decoration: none">Menú Box</a><a href="plp.html" style="text-decoration: none; color: #C2185B">Especial Navidad</a><a href="plp.html" style="text-decoration: none">Ofertas de la semana</a><a href="receta.html" style="text-decoration: none">Recetas</a><a href="suma-empresa.html" style="text-decoration: none">Sumá tu empresa</a>
+</nav>
+</div>
+<sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 0; right: 0; top: 100%; z-index: 5; background: #FFFFFF; border-top: 1px solid #E3E6EB; box-shadow: 0 16px 32px rgba(14,55,128,.15)">
+<dc-import name="MegaPanel" hint-size="100%,380px"></dc-import>
+</div>
+</sc-if>
+</header>
+
+<main style="max-width: 1280px; margin: 0 auto; padding: 20px 32px 48px; display: flex; flex-direction: column; gap: 24px">
+<div style="font-size: 13px; color: #5A6672">Inicio › Box › Box navideños › Box Navideño Sin Gluten</div>
+
+<section style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 16px; padding: 28px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px">
+<div style="position: relative; aspect-ratio: 4 / 3; background: #FFFFFF; overflow: hidden; border-radius: 12px; display: flex; align-items: center; justify-content: center">
+<img src="img/f15d9451a2b2d2adcaa0ae96f9108631.jpg" alt="Box Navideño Sin Gluten" style="height: 100%; width: auto; object-fit: contain">
+<span style="position: absolute; top: 12px; left: 12px; background: #0E3780; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 4px">24 productos</span>
+<span style="position: absolute; top: 12px; right: 12px; background: #0C7A3E; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 4px">Sin TACC</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px">
+<div style="aspect-ratio: 1 / 1; border: 2px solid #0E3780; border-radius: 8px; background: #FFFFFF; overflow: hidden"><img src="img/f15d9451a2b2d2adcaa0ae96f9108631.jpg" alt="Box Navideño Sin Gluten, vista principal" style="width: 100%; height: 100%; object-fit: contain"></div><div style="aspect-ratio: 1 / 1; border-radius: 8px; background: #F4F5F7"></div><div style="aspect-ratio: 1 / 1; border-radius: 8px; background: #F4F5F7"></div><div style="aspect-ratio: 1 / 1; border-radius: 8px; background: #F4F5F7"></div><div style="aspect-ratio: 1 / 1; border-radius: 8px; background: #F4F5F7"></div>
+</div>
+</div>
+
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 16px">
+<div><h1 style="margin: 0; font-size: 28px; line-height: 1.2">Box Navideño Sin Gluten</h1>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5A6672">Selección navideña sin TACC: pan dulces, budines y alfajores Smams, turrones, garrapiñadas y bebidas para el brindis.</p></div>
+
+<sc-if value="{{ sesion }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #6B7480"><s>$118.738</s><span style="background: #E8F6EE; color: #0C7A3E; font-weight: 700; padding: 2px 8px; border-radius: 4px">57% OFF</span></div>
+<div style="font-size: 34px; font-weight: 700; color: #0E3780">$51.310</div>
+<div style="font-size: 13px; color: #3A4652">Con cupón <b>HH2026</b> de 12 a 15 h: 15% OFF adicional</div>
+</div>
+</sc-if>
+<sc-if value="{{ visitante }}" hint-placeholder-val="{{ true }}">
+<div style="background: #EAF4FB; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 10px"><span style="display: inline-flex; width: 22px; height: 22px; border-radius: 11px; background: #5B46F9; color: #FFFFFF; font-size: 11px; font-weight: 700; align-items: center; justify-content: center">1</span><b style="color: #0E3780">Este precio es exclusivo para empresas adheridas</b></div>
+<div style="font-size: 14px; color: #3A4652">Ingresá con tu cuenta para ver tu precio y el descuento de tu empresa.</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" onClick="{{ toggle }}" style="height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #0E3780; color: #FFFFFF; font-family: inherit; font-weight: 600; font-size: 14px; cursor: pointer">Ingresar para ver mi precio</button><a href="#" style="align-self: center; font-size: 14px; font-weight: 600">Sumá tu empresa</a></div>
+</div>
+</sc-if>
+
+<div style="display: flex; align-items: center; gap: 16px"><span style="font-size: 14px">Cantidad</span>
+<div style="display: flex; align-items: center; border: 1px solid #CDD3DA; border-radius: 8px"><button type="button" aria-label="Restar" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 18px; color: #0E3780">−</button><span style="width: 32px; text-align: center; font-weight: 600">1</span><button type="button" aria-label="Sumar" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 18px; color: #0E3780">+</button></div></div>
+
+<div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center">
+<a href="carrito-sesion.html" style="flex: 1 1 180px; height: 52px; border-radius: 8px; background: #0E3780; color: #FFFFFF; font-weight: 700; font-size: 16px; text-decoration: none; display: flex; align-items: center; justify-content: center">Comprar ahora</a>
+<a href="carrito-sesion.html" style="flex: 1 1 180px; height: 52px; box-sizing: border-box; border: 1.5px solid #0E3780; border-radius: 8px; background: #FFFFFF; color: #0E3780; font-weight: 600; font-size: 16px; text-decoration: none; display: flex; align-items: center; justify-content: center">Agregar al carrito</a>
+<span style="display: inline-flex; width: 22px; height: 22px; border-radius: 11px; background: #5B46F9; color: #FFFFFF; font-size: 11px; font-weight: 700; align-items: center; justify-content: center">3</span>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid #E3E6EB; border-radius: 10px">
+<a href="#" style="padding: 12px; font-size: 13px; text-decoration: none; border-right: 1px solid #E3E6EB"><b style="display: block">Medios de pago</b><span style="color: #5A6672">[Cuotas según config.]</span></a>
+<a href="#" style="padding: 12px; font-size: 13px; text-decoration: none; border-right: 1px solid #E3E6EB"><b style="display: block">Calcular envío</b><span style="color: #5A6672">Gratis desde $60.000</span></a>
+<a href="#" style="padding: 12px; font-size: 13px; text-decoration: none"><b style="display: block">Recetas</b><span style="color: #5A6672">Ideas con este box</span></a>
+</div>
+<div style="display: flex; gap: 8px; align-items: center; font-size: 12px; color: #5A6672"><span style="display: inline-flex; width: 18px; height: 18px; border-radius: 9px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; align-items: center; justify-content: center">13</span>Mensaje de cuotas según lo que realmente está habilitado</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; gap: 10px"><h2 style="margin: 0; font-size: 22px">Qué trae este box</h2><span style="font-size: 14px; color: #5A6672">24 productos · 14 tipos</span><span style="display: inline-flex; width: 22px; height: 22px; border-radius: 11px; background: #5B46F9; color: #FFFFFF; font-size: 11px; font-weight: 700; align-items: center; justify-content: center">5</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{ contenido }}" as="c" hint-placeholder-count="12">
+<div style="display: flex; align-items: center; gap: 10px; padding: 10px; border: 1px solid #E3E6EB; border-radius: 10px; font-size: 13px"><sc-if value="{{ c.img }}" hint-placeholder-val="{{ true }}"><img src="{{ c.img }}" alt="{{ c.nombre }}" style="width: 56px; height: 56px; flex: none; border-radius: 8px; object-fit: contain; background: #FFFFFF"></sc-if><sc-if value="{{ c.sinImg }}" hint-placeholder-val="{{ false }}"><span style="width: 56px; height: 56px; flex: none; border-radius: 8px; background: #F3F5F8; border: 1px dashed #CDD3DA; color: #8A94A0; font-size: 10px; display: flex; align-items: center; justify-content: center; text-align: center">sin foto</span></sc-if><span><b style="display: block">{{ c.nombre }}</b><span style="color: #5A6672">{{ c.marca }}</span></span></div>
+</sc-for>
+</div>
+<div style="font-size: 12px; color: #5A6672">Contenido y cantidades tomados de la descripción del producto en la tienda. Sin foto todavía: galletitas con chips Smams y mix de frutos secos. Recordá verificar la identificación sin TACC en cada envase.</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; gap: 10px"><h2 style="margin: 0; font-size: 22px">Otros box que te pueden gustar</h2><span style="display: inline-flex; width: 22px; height: 22px; border-radius: 11px; background: #5B46F9; color: #FFFFFF; font-size: 11px; font-weight: 700; align-items: center; justify-content: center">16</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+<sc-for list="{{ recos }}" as="r" hint-placeholder-count="4">
+<a href="{{ r.href }}" style="text-decoration: none; color: #212B36; background: #FFFFFF; border: 1px solid #E3E6EB; border-radius: 12px; padding: 12px; display: flex; gap: 12px; align-items: center"><img src="{{ r.img }}" alt="{{ r.n }}" style="width: 64px; height: 64px; flex: none; border-radius: 8px; object-fit: contain; background: #FFFFFF"><span style="font-size: 14px; font-weight: 600">{{ r.n }}</span></a>
+</sc-for>
+</div>
+</section>
+
+<div style="display: flex; justify-content: center"><button type="button" onClick="{{ toggle }}" style="border: 1.5px dashed #5B46F9; background: #FFFFFF; color: #5B46F9; font-family: inherit; font-weight: 600; font-size: 13px; padding: 10px 16px; border-radius: 8px; cursor: pointer">{{ toggleLabel }}</button></div>
+</main>
+</div>
+</template>
+<script type="text/x-logic" data-logic="__root" data-props='{"sesionInicial":{"editor":"boolean","default":false},"$preview":{"width":1280,"height":1660}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { sesion: null, menu: false }; }
+  renderVals() {
+    const s = this.state.sesion ?? (this.props.sesionInicial ?? false);
+    return {
+      menu: this.state.menu, menuBg: this.state.menu ? '#0E3780' : '#EAF4FB', menuFg: this.state.menu ? '#FFFFFF' : '#0E3780', toggleMenu: () => this.setState({ menu: !this.state.menu }),
+      sesion: s, visitante: !s,
+      toggleLabel: s ? 'Ver como visitante (sin sesión)' : 'Ver como cliente con sesión iniciada',
+      toggle: () => this.setState({ sesion: !s }),
+      contenido: [{"nombre": "Pan dulce con chips de chocolate", "marca": "Smams · sin TACC · x1", "img": "img/3ed50c8a6a73591833348b43ef4fb3d7.jpg", "sinImg": false}, {"nombre": "Pan dulce con frutas", "marca": "Smams · sin TACC · x1", "img": "img/a951afd9955f02c7e53f456e4277e513.jpg", "sinImg": false}, {"nombre": "Budín vainilla con chips", "marca": "Smams · sin TACC · x1", "img": "img/4104e24be5b75dcb505a523bb292608b.jpg", "sinImg": false}, {"nombre": "Budín de vainilla", "marca": "Smams · sin TACC · x1", "img": "img/02916ba80bcbfac45404c4f73d592375.jpg", "sinImg": false}, {"nombre": "Budín de limón", "marca": "Smams · sin TACC · x1", "img": "img/d5043b83c8dcb3bf80101fdcbe46634a.jpg", "sinImg": false}, {"nombre": "Alfajor", "marca": "Smams · sin TACC · x8", "img": "img/2ed1ce613994f2ffb08891a22c645ce2.jpg", "sinImg": false}, {"nombre": "Vino tinto Malbec 750 ml", "marca": "Nieto Senetiner · x1", "img": "img/15e3ff3a205a133801ef20749b6b5ce5.jpg", "sinImg": false}, {"nombre": "Sidra 1888", "marca": "Sin TACC · x1", "img": "img/36163793a5aab123eb45d8be2d307f71.jpg", "sinImg": false}, {"nombre": "Mantecol bajo en sodio 111 g", "marca": "Georgalos · x2", "img": "img/287032307ce57068d55b32d365068060.jpg", "sinImg": false}, {"nombre": "Garrapiñada de maní", "marca": "Georgalos · sin TACC · x2", "img": "img/1b69837460d7c50de60efa26be46aa9e.jpg", "sinImg": false}, {"nombre": "Maní con chocolate confitado", "marca": "Georgalos · sin TACC · x1", "img": "img/80ae3b95be23dc14535a4d07fab3a8c8.jpg", "sinImg": false}, {"nombre": "Turrón de maní con miel", "marca": "Georgalos · sin TACC · x1", "img": "img/b8c4b2380c547b341ce957fe003d55af.jpg", "sinImg": false}, {"nombre": "Galletitas con chips 150 g", "marca": "Smams · sin TACC · x1", "img": null, "sinImg": true}, {"nombre": "Mix de frutos secos", "marca": "x1", "img": null, "sinImg": true}],
+      recos: [{"n": "Box Navideño Premium", "img": "img/a46f328a8972984117a83352cbd0239e.jpg", "href": "pdp.html"}, {"n": "Box Navideño Deluxe", "img": "img/7851bcbe3b893ee11caa49e6a73230dc.jpg", "href": "#"}, {"n": "Box Navideño Clásico", "img": "img/2dda8204ab8a99e0112a44d94aad4d74.jpg", "href": "#"}, {"n": "Box Sin Gluten mensual", "img": "img/f15d9451a2b2d2adcaa0ae96f9108631.jpg", "href": "#"}]
+    };
+  }
+}
+</script>
+<template data-component="MegaPanel">
+
+<div style="font-family: Poppins, Arial, sans-serif; color: #212B36; background: #FFFFFF">
+<div style="max-width: 1440px; margin: 0 auto; padding: 28px 40px 32px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 999 1 720px; min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px">
+<sc-for list="{{ cols }}" as="c" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px"><b style="font-size: 13px; letter-spacing: .06em; color: #0E3780">{{ c.titulo }}</b><span style="display: inline-flex; width: 18px; height: 18px; border-radius: 9px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; align-items: center; justify-content: center">{{ c.n }}</span></div>
+<sc-for list="{{ c.links }}" as="l" hint-placeholder-count="5">
+<a href="plp.html" style="font-size: 15px; text-decoration: none; padding: 3px 0">{{ l }}</a>
+</sc-for>
+<a href="plp.html" style="font-size: 14px; font-weight: 700; color: #0E3780; padding-top: 4px">{{ c.todos }}</a>
+</div>
+</sc-for>
+</div>
+<div style="flex: 1 1 300px; max-width: 360px; display: flex; flex-direction: column; gap: 12px">
+<a href="plp.html" style="background: #0E3780; color: #FFFFFF; border-radius: 14px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 6px; min-height: 140px; justify-content: flex-end"><span style="font-size: 13px; color: #9FD0F0; font-weight: 600">Especial Navidad</span><b style="font-size: 20px; line-height: 1.2">Box navideños con hasta 35% de ahorro</b><span style="font-size: 14px; font-weight: 600">Ver box →</span></a>
+<div style="display: flex; align-items: center; gap: 8px"><b style="font-size: 13px; letter-spacing: .06em; color: #0E3780">ATAJOS</b><span style="display: inline-flex; width: 18px; height: 18px; border-radius: 9px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; align-items: center; justify-content: center">43</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ atajos }}" as="a" hint-placeholder-count="5">
+<a href="plp.html" style="border: 1px solid #CDD3DA; border-radius: 20px; padding: 7px 12px; font-size: 13px; font-weight: 600; text-decoration: none">{{ a }}</a>
+</sc-for>
+</div>
+</div>
+</div>
+</div>
+</template>
+<script type="text/x-logic" data-logic="MegaPanel" data-props='{"$preview":{"width":1440,"height":380}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      cols: [
+        { titulo: 'BOX', n: '41', links: ['Box del mes', 'Box para la semana', 'Box sin gluten', 'Box navideños', 'Box para compartir'], todos: 'Ver todos los box' },
+        { titulo: 'POR TAMAÑO', n: '44', links: ['Chicos', 'Grandes (XL)'], todos: 'Ver todos' },
+        { titulo: 'MENÚ BOX', n: '42', links: ['Avenas', 'Pastas', 'Arroces', 'Sopas', 'Chef', 'Combos'], todos: 'Ver todo Menú Box' },
+        { titulo: 'MARCAS', n: '45', links: ['Paseo', 'Cañuelas', '9 de Oro', 'Mamá Cocina', 'Pureza', 'San Agustín'], todos: 'Ver todas las marcas' }
+      ],
+      atajos: ['Ofertas de la semana', 'Más vendidos', 'Lanzamientos', 'Happy Hour 12 a 15 h', 'Viandas para chicos']
+    };
+  }
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

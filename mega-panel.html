@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menú de Beneficios · Megamenú de categorías (desktop)</title>
+<link rel="icon" href="img/b71b58b9c3fcaf63e0f662c28009297e.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#212B36}a:hover{color:#0E3780}
+</style>
+</head>
+<body><div role="note" style="background:#212B36;color:#fff;font:600 13px/1.4 Poppins,Arial,sans-serif;text-align:center;padding:8px 12px">Prototipo de diseño · No es la tienda real. No ingreses datos personales ni de tarjetas.</div>
+<div id="app"></div>
+<template data-component="__root">
+
+<div style="font-family: Poppins, Arial, sans-serif; color: #212B36; background: #FFFFFF">
+<div style="max-width: 1440px; margin: 0 auto; padding: 28px 40px 32px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 999 1 720px; min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px">
+<sc-for list="{{ cols }}" as="c" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 8px"><b style="font-size: 13px; letter-spacing: .06em; color: #0E3780">{{ c.titulo }}</b><span style="display: inline-flex; width: 18px; height: 18px; border-radius: 9px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; align-items: center; justify-content: center">{{ c.n }}</span></div>
+<sc-for list="{{ c.links }}" as="l" hint-placeholder-count="5">
+<a href="plp.html" style="font-size: 15px; text-decoration: none; padding: 3px 0">{{ l }}</a>
+</sc-for>
+<a href="plp.html" style="font-size: 14px; font-weight: 700; color: #0E3780; padding-top: 4px">{{ c.todos }}</a>
+</div>
+</sc-for>
+</div>
+<div style="flex: 1 1 300px; max-width: 360px; display: flex; flex-direction: column; gap: 12px">
+<a href="plp.html" style="background: #0E3780; color: #FFFFFF; border-radius: 14px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 6px; min-height: 140px; justify-content: flex-end"><span style="font-size: 13px; color: #9FD0F0; font-weight: 600">Especial Navidad</span><b style="font-size: 20px; line-height: 1.2">Box navideños con hasta 35% de ahorro</b><span style="font-size: 14px; font-weight: 600">Ver box →</span></a>
+<div style="display: flex; align-items: center; gap: 8px"><b style="font-size: 13px; letter-spacing: .06em; color: #0E3780">ATAJOS</b><span style="display: inline-flex; width: 18px; height: 18px; border-radius: 9px; background: #5B46F9; color: #FFFFFF; font-size: 10px; font-weight: 700; align-items: center; justify-content: center">43</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ atajos }}" as="a" hint-placeholder-count="5">
+<a href="plp.html" style="border: 1px solid #CDD3DA; border-radius: 20px; padding: 7px 12px; font-size: 13px; font-weight: 600; text-decoration: none">{{ a }}</a>
+</sc-for>
+</div>
+</div>
+</div>
+</div>
+</template>
+<script type="text/x-logic" data-logic="__root" data-props='{"$preview":{"width":1440,"height":380}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      cols: [
+        { titulo: 'BOX', n: '41', links: ['Box del mes', 'Box para la semana', 'Box sin gluten', 'Box navideños', 'Box para compartir'], todos: 'Ver todos los box' },
+        { titulo: 'POR TAMAÑO', n: '44', links: ['Chicos', 'Grandes (XL)'], todos: 'Ver todos' },
+        { titulo: 'MENÚ BOX', n: '42', links: ['Avenas', 'Pastas', 'Arroces', 'Sopas', 'Chef', 'Combos'], todos: 'Ver todo Menú Box' },
+        { titulo: 'MARCAS', n: '45', links: ['Paseo', 'Cañuelas', '9 de Oro', 'Mamá Cocina', 'Pureza', 'San Agustín'], todos: 'Ver todas las marcas' }
+      ],
+      atajos: ['Ofertas de la semana', 'Más vendidos', 'Lanzamientos', 'Happy Hour 12 a 15 h', 'Viandas para chicos']
+    };
+  }
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>
