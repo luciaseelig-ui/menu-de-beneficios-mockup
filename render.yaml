@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: menu-de-beneficios-mockup
+    runtime: static
+    buildCommand: mkdir -p public && cp -r *.html app.js img public/
+    staticPublishPath: ./public
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow
